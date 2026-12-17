@@ -35,7 +35,7 @@ const fetchProgress = useCallback(async () => {
             localStorage.getItem("accessToken");
 
         const API_URL =
-            import.meta.env.VITE_API_URL || "http://localhost:5000";
+            import.meta.env.VITE_API_URL || "https://yogifyai.onrender.com";
 
         if (!token) {
             setError("Please log in to view your progress.");
@@ -180,7 +180,7 @@ const saveYogaProgress = useCallback(async (seconds) => {
             localStorage.getItem("accessToken");
 
         const API_URL =
-            import.meta.env.VITE_API_URL || "http://localhost:5000";
+            import.meta.env.VITE_API_URL || "https://yogifyai.onrender.com";
 
         const response = await fetch(
             `${API_URL}/api/progress`,
